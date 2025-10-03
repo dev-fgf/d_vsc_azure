@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: azure-ghl-integration
+metadata:
+  template: azure-ghl-integration@0.0.1-beta
+
+services:
+  api:
+    project: .
+    language: js
+    host: function
+    
+hooks:
+  postup:
+    - echo "Setting up database schema..."
+    - echo "Run the SQL scripts in sql/ folder to create the database schema"
+    - echo "Webhook URL: https://{{.Env.AZURE_FUNCTION_APP_NAME}}.azurewebsites.net/api/webhook/ghl"
+
+infra:
+  provider: bicep
+  path: infra
+
+pipeline:
+  provider: github
+  variables:
+    - AZURE_SUBSCRIPTION_ID
+    - AZURE_RESOURCE_GROUP
+    - AZURE_LOCATION

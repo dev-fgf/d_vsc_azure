@@ -1,0 +1,18 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "MYSQL_HOST": "localhost",
+    "MYSQL_DATABASE": "gohighlevel_sync_dev",
+    "MYSQL_USERNAME": "dev_user",
+    "MYSQL_PASSWORD": "dev_password",
+    "MYSQL_PORT": "3306",
+    "MYSQL_SSL": "false",
+    "GHL_WEBHOOK_SECRET": "your_dev_webhook_secret_here",
+    "KEY_VAULT_URL": "",
+    "APPLICATIONINSIGHTS_CONNECTION_STRING": ""
+  },
+  "ConnectionStrings": {}
+}

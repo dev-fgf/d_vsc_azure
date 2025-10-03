@@ -1,0 +1,16 @@
+{
+  "name": "azure-ghl-integration",
+  "version": "1.0.0", 
+  "description": "GoHighLevel to Azure MySQL integration with webhook processing",
+  "main": "app-debug.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.5.1",
+    "mysql2": "^3.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

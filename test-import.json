@@ -1,0 +1,25 @@
+{
+  "contacts": [
+    {
+      "id": "test-contact-1",
+      "contactId": "test-contact-1",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "test@example.com",
+      "phone": "555-0123",
+      "address1": "",
+      "city": "",
+      "state": "",
+      "postalCode": "",
+      "country": "",
+      "companyName": "",
+      "website": "",
+      "timezone": "",
+      "source": "test",
+      "dateAdded": "2025-10-03T05:26:00.000Z",
+      "dateUpdated": "2025-10-03T05:26:00.000Z",
+      "tags": "",
+      "customFields": null
+    }
+  ]
+}
